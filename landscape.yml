@@ -2646,6 +2646,16 @@ landscape:
             logo: incore.svg
             crunchbase: https://www.crunchbase.com/organization/incore-semiconductors
           - item:
+            name: Insper-RISC-V
+            description: >-
+              Open source, modular 32-bit RISC-V SoC and core written in VHDL at Insper, Brazil. Five-stage pipeline, RV32I or RV32E base with
+              optional ISA extensions, simulation and FPGA platforms.
+            homepage_url: https://github.com/insper-riscv/Insper-RISC-V
+            repo_url: https://github.com/insper-riscv/Insper-RISC-V
+            logo: insper-riscv.svg
+            organization:
+              name: Insper
+          - item:
             name: lowRISC
             homepage_url: https://lowrisc.org/
             repo_url: https://github.com/lowRISC/opentitan
