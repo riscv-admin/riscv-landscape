@@ -3737,6 +3737,15 @@ landscape:
             homepage_url: https://uefi.org/
             logo: uefi.svg
             crunchbase: https://www.crunchbase.com/organization/uefi-forum
+          - item:
+            name: RISC-V Trusted Firmware (TF-RV)
+            description: >-
+              Open-source M-mode firmware for RISC-V platforms, providing runtime and security services.
+            homepage_url: https://tf-rv.readthedocs.io
+            repo_url: https://github.com/TF-RV/TF-RV
+            logo: tf-rv.svg
+            organization:
+              name: TF-RV
   - category:
     name: Design Tools + Compilers
     subcategories:
